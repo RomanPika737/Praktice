@@ -193,13 +193,34 @@
                 <h2 class="title">Чим ми займаємося</h2>
                 <ul class="work-list list">
                     <li class="work-list-item">
-                        <a class="link" href="#"><img src="./images/box1.jpg" alt="Фото роботи 1" width="370"></a>
+                        <a class="link" href="#">
+                            <div class="product-thumb">
+                                <img src="./images/box1.jpg" alt="Фото роботи 1" width="370">
+                                <div class="product-description">
+                                    <p class="description">Десктопні додатки</p>
+                                </div>
+                            </div>
+                        </a>
                     </li>
                     <li class="work-list-item">
-                        <a class="link" href="#"><img src="./images/box2.jpg" alt="Фото роботи 2" width="370"></a>
+                        <a class="link" href="#">
+                            <div class="product-thumb">
+                                <img src="./images/box2.jpg" alt="Фото роботи 2" width="370">
+                                <div class="product-description">
+                                    <p class="description">Мобільні додатки</p>
+                                </div>
+                            </div>
+                        </a>
                     </li>
                     <li class="work-list-item">
-                        <a class="link" href="#"><img src="./images/box3.jpg" alt="Фото роботи 3" width="370"></a>
+                        <a class="link" href="#">
+                            <div class="product-thumb">
+                                <img src="./images/box3.jpg" alt="Фото роботи 3" width="370">
+                                <div class="product-description">
+                                    <p class="description">Дизайнерські рішення</p>
+                                </div>
+                            </div>
+                        </a>
                     </li>
                 </ul>
                 </div>
@@ -425,7 +446,8 @@
         </a>
         <address class="address">
             <ul class="links list">
-                <li class="item"><a class="map" href="https://maps.app.goo.gl/XY9bJakmbxrL1zMk9" target="_blank" 
+                <li class="item">
+                    <a class="map" href="https://maps.app.goo.gl/XY9bJakmbxrL1zMk9" target="_blank" 
                     rel="noopener nofollow noreferrer">м. Київ, пр-т Лесі Українки, 26</a></li>
                 <li class="item"><a class="link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
                 <li class="item"><a class="link" href="tel:+380961111111">+38 096 111 11 11</a></li>
@@ -433,9 +455,7 @@
         </address>
         </div>
         <div class="footer-social-links">
-            <p class="footer-social">
-                ПРИЄДНУЙТЕСЬ
-            </p>
+            <p class="footer-social">ПРИЄДНУЙТЕСЬ</p>
             <ul class="social-link list footer-item">
                 <li class="social-link-item">
                     <a href="" class="link footer-link">
@@ -466,6 +486,26 @@
                     </a>
                 </li>
             </ul>
+        </div>
+        <div class="email-input">
+            <p class="input-title"><strong>Підпишіться на розсилку</strong></p>
+            <form class="form-footer">
+                <div class="form-field-footer">
+                    <input
+                    class="form-input-footer"
+                    type="email"
+                    name="email"
+                    placeholder="E-mail"
+                    autocomplete="on"
+                    />
+                    <button class="footer-button button" type="submit">
+                        Підписатися
+                        <svg class="input-svg-footer" width="24" height="24">
+                            <use href="./images/icons.svg#icon-send"></use>
+                        </svg>  
+                    </button>
+                </div>
+            </form>
         </div>
         </div>
     </footer>

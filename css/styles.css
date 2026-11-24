@@ -221,7 +221,7 @@ body {
 
 }
 
-.contacts-header .link:hover .mail-icon{
+.contacts-header .link:hover .mail-icon {
     transform: scale(1.5) rotate(360deg);
 }
 
@@ -439,7 +439,45 @@ main {
     margin-top: 20px;
 }
 
-.m
+.modal-textarea {
+    padding: 12px 16px;
+    height: 120px;
+    width: 100%;
+    border: 1px solid rgba(33,33,33,0.2);
+    border-radius: 4px;
+    resize: none;
+}
+
+.modal-textarea::placeholder {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 0.01em;
+    color: rgba(117, 117, 117, 0.5);
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkbox input[type='checkbox'] {
+    width: 16px;
+    height: 15px;
+}
+
+.form-checkbox {
+    margin-left: 8px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.71;
+    letter-spacing: 0.03em;
+    color: var(--main-text-color);
+}
+
+.checkbox .link {
+    color: var(--accent-color);
+}
 
 
                              /*FEATURES*/
@@ -532,13 +570,46 @@ main {
     color: var(--title-text-color);
 }
 
+/*.work-list img {
+    display: block;
+}*/
+
 .work-list {
     display: flex;
+    flex-wrap: wrap;
     margin-top: 50px;
 }
 
 .work-list .work-list-item + .work-list-item {
     margin-left: 30px;
+}
+
+.product-thumb {
+    position: relative;
+}
+
+.product-description {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: rgba(47, 48, 58, 0.8);
+}
+
+.product-description > .description {
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.14;
+    text-align: center;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--background-color);
 }
 
                               /*---------TEAM---------*/
@@ -796,6 +867,65 @@ main {
     background-color: rgba(255, 255, 255, 0.1);
 }
 
+.email-input {
+    margin-left: auto;
+}
+
+.input-title {
+    display: block;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.14;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--background-color);
+}
+
+.form-input-footer {
+    height: 50px;
+    width: 358px;
+    padding: 16px 15px;
+    margin-right: 12px;
+    color: var(--background-color);
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.15));
+    border-radius: 4px;
+}
+
+.form-input-footer::placeholder {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.25;
+    /* identical to box height, or 125% */
+    letter-spacing: 0.03em;
+    
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-field-footer {
+    display: flex;
+}
+
+.footer-button {
+    display: flex;
+    justify-content: center;
+    padding: 10px 28px;
+}
+
+.input-svg-footer {
+    margin-left: 10px;
+
+    transition-property: transform;
+    transition-duration: var(--transition-duration);
+    transition-timing-function: var(--transition-timing-function);
+}
+
+.footer-button:hover .input-svg-footer {
+    transform: scale(1.3);
+}
+
                      /* PORTFOLIO PAGE*/
 
                        /*FILTERS*/
@@ -834,6 +964,10 @@ main {
     border-radius: 4px;
     cursor: pointer;
     border: solid transparent;
+
+    transition: color var(--transition-duration) var(--transition-timing-function),
+                background-color var(--transition-duration) var(--transition-timing-function),
+                box-shadov var(--transition-duration) var(--transition-timing-function);
 }
 
 .button-filter:hover,
@@ -903,6 +1037,8 @@ main {
 .portfolio-card {
     display: block;
     text-decoration: none;
+
+    transition: box-shadow var(--transition-duration) var(--transition-timing-function);
 }
 
 .portfolio-list-item {
@@ -911,6 +1047,7 @@ main {
     flex-basis: calc(100% / 3 - var(--card-set-gap));
     margin-top: var(--card-set-gap);
     margin-left: var(--card-set-gap);
+    transition: box-shadow var(--transition-duration) var(--transition-timing-function);
 }
 
 .portfolio-list-item:hover,
@@ -920,4 +1057,38 @@ main {
                 0px 4px 4px rgba(0, 0, 0, 0.06),
                 1px 4px 6px rgba(0, 0, 0, 0.16);
     /*border-radius: 4px;*/
+}
+
+.portfolio-card:hover .card-description,
+.portfolio-card:focus .card-description {
+    transform: translateY(0);
+    box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.12),
+                0px 4px 4px rgba(0, 0, 0, 0.06),
+                1px 4px 6px rgba(0, 0, 0, 0.16);
+}
+
+.card-thumb {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-description {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(33, 150, 243, 0.9);
+    transform: translateY(101%);
+    transition: transform var(--transition-duration) var(--transition-timing-function);
+}
+
+.card-thumb .card-description-text {
+    display: inline-block;
+    margin: 63px 24px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.56;
+    letter-spacing: 0.03em;
+    color: var(--background-color);
 }
