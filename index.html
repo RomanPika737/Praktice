@@ -36,12 +36,18 @@
         </nav>
         <div class="mail-tel">
                 <ul class="contacts-header list">
-                    <li class="mail-tel-item"><a class="link" href="mailto:info@devstudio.com"><svg class="mail-icon" width="16" height="12">
-                        <use href="./images/icons.svg#icon-envelope"></use>
-                    </svg>info@devstudio.com</a></li>
-                    <li class="mail-tel-item"><a class="link" href="tel:+380961111111"><svg class="mail-icon" width="10" height="16">
-                        <use href="./images/icons.svg#icon-smartphone"></use>
-                    </svg>+38 096 111 11 11</a></li>
+                    <li class="mail-tel-item">
+                        <a class="link" href="mailto:info@devstudio.com">
+                            <svg class="mail-icon" width="16" height="12">
+                                <use href="./images/icons.svg#icon-envelope"></use>
+                            </svg>info@devstudio.com</a>
+                    </li>
+                    <li class="mail-tel-item">
+                        <a class="link" href="tel:+380961111111">
+                            <svg class="mail-icon" width="10" height="16">
+                                <use href="./images/icons.svg#icon-smartphone"></use>
+                            </svg>+38 096 111 11 11</a>
+                    </li>
                 </ul>
             </div>
         </div>
@@ -69,6 +75,7 @@
                             <p class="modal-title">Залиште свої дані, ми вам передзвонимо</p>
                             <div class="form-field">
                                 <label for="name" class="form-label">Ім'я</label>
+                                <div class="input-wrapper">
                                 <input
                                     class="form-input"
                                     type="text"
@@ -80,9 +87,11 @@
                                 <svg class="input-svg" width="18" height="18">
                                     <use href="./images/icons.svg#icon-person-black"></use>
                                 </svg>
+                                </div>
                             </div>
                             <div class="form-field">
                                 <label for="tel" class="form-label">Телефон</label>
+                                <div class="input-wrapper">
                                 <input
                                     class="form-input"
                                     type="tel"
@@ -94,9 +103,11 @@
                                 <svg class="input-svg" width="18" height="18">
                                     <use href="./images/icons.svg#icon-phone-black"></use>
                                 </svg>
+                                </div>
                             </div>
                             <div class="form-field">
-                                <label for="email" class="form-label">Email</label>
+                                <label for="email" class="form-label">E-mail</label>
+                                <div class="input-wrapper">
                                 <input
                                     class="form-input"
                                     type="email"
@@ -108,6 +119,7 @@
                                 <svg class="input-svg" width="18" height="18">
                                     <use href="./images/icons.svg#icon-email-black"></use>
                                 </svg>
+                                </div>
                             </div>
                             <div class="form-field">
                                 <label for="comment" class="form-label">Коментар</label>
@@ -118,17 +130,23 @@
                                     placeholder="Введіть текст"
                                 ></textarea>
                             </div>
-                            <div class="checkbox">
+                            <div class="checkbox check-field">
                                 <input
-                                    class="checkbox-input"
+                                    class="visually-hidden"
                                     type="checkbox"
                                     name="privacy policy"
                                     id="privacy policy"
                                     
                                 />
-                                <label for="privacy policy" 
-                                class="form-checkbox">Погоджуюся з розсилкою та приймаю
-                                <a href="#" class="link">Умови договору</a></label>
+                                <label for="privacy policy" class="form-checkbox">
+                                    <span class="checkbox-agree">
+                                       <svg class="checkbox-svg" width="16px" height="15px">
+                                          <use href="./images/icons.svg#icon-check"></use>
+                                        </svg>
+                                    </span>
+                                    <span>Погоджуюся з розсилкою та приймаю</span>
+                                        <a href="" class="link"><span>Умови договору</span></a>
+                                </label>
                             </div>
                             <button class="button" type="submit">Відправити</button>
                         </form>
@@ -239,28 +257,32 @@
                         <div class="social-links">
                             <ul class="social-link list">
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://www.secure.instagram.com/accounts/login/?next=/popup_cxofficial/&source=desktop_nav&hl=uk" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-instagram"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoidWsifQ%3D%3D%22%7D" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-twitter"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://uk-ua.facebook.com/" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-facebook"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://www.linkedin.com/login" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-linkedin"></use>
                                         </svg>
@@ -275,29 +297,33 @@
                         <p class="position" lang="en">Frontend Developer</p>
                         <div class="social-links">
                             <ul class="social-link list">
-                                <li class="social-link-item">
-                                    <a href="" class="link">
+                                 <li class="social-link-item">
+                                    <a href="https://www.secure.instagram.com/accounts/login/?next=/popup_cxofficial/&source=desktop_nav&hl=uk" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-instagram"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoidWsifQ%3D%3D%22%7D" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-twitter"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://uk-ua.facebook.com/" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-facebook"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://www.linkedin.com/login" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-linkedin"></use>
                                         </svg>
@@ -312,29 +338,33 @@
                         <p class="position" lang="uk">Marketing</p>
                         <div class="social-links">
                             <ul class="social-link list">
-                                <li class="social-link-item">
-                                    <a href="" class="link">
+                                 <li class="social-link-item">
+                                    <a href="https://www.secure.instagram.com/accounts/login/?next=/popup_cxofficial/&source=desktop_nav&hl=uk" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-instagram"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoidWsifQ%3D%3D%22%7D" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-twitter"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://uk-ua.facebook.com/" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-facebook"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://www.linkedin.com/login" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-linkedin"></use>
                                         </svg>
@@ -349,29 +379,33 @@
                         <p class="position" lang="en">UI/UX Designer</p>
                         <div class="social-links">
                             <ul class="social-link list">
-                                <li class="social-link-item">
-                                    <a href="" class="link">
+                                 <li class="social-link-item">
+                                    <a href="https://www.secure.instagram.com/accounts/login/?next=/popup_cxofficial/&source=desktop_nav&hl=uk" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-instagram"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoidWsifQ%3D%3D%22%7D" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-twitter"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://uk-ua.facebook.com/" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-facebook"></use>
                                         </svg>
                                     </a>
                                 </li>
                                 <li class="social-link-item">
-                                    <a href="" class="link">
+                                    <a href="https://www.linkedin.com/login" 
+                                    class="link" rel="noopener nofollow noreferrer" target="_blank">
                                         <svg  class="media-icon" width="20" height="20">
                                             <use href="./images/icons.svg#icon-linkedin"></use>
                                         </svg>
@@ -458,28 +492,32 @@
             <p class="footer-social">ПРИЄДНУЙТЕСЬ</p>
             <ul class="social-link list footer-item">
                 <li class="social-link-item">
-                    <a href="" class="link footer-link">
+                    <a href="https://www.secure.instagram.com/accounts/login/?next=/popup_cxofficial/&source=desktop_nav&hl=uk" 
+                    class="link footer-link" rel="noopener nofollow noreferrer" target="_blank">
                         <svg  class="media-icon" width="20" height="20">
                             <use href="./images/icons.svg#icon-instagram"></use>
                         </svg>
                     </a>
                 </li>
                 <li class="social-link-item">
-                    <a href="" class="link footer-link">
+                    <a href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoidWsifQ%3D%3D%22%7D" 
+                    class="link footer-link" rel="noopener nofollow noreferrer" target="_blank">
                         <svg  class="media-icon" width="20" height="20">
                             <use href="./images/icons.svg#icon-twitter"></use>
                         </svg>
                     </a>
                 </li>
                 <li class="social-link-item">
-                    <a href="" class="link footer-link">
+                    <a href="https://uk-ua.facebook.com/" 
+                    class="link footer-link" rel="noopener nofollow noreferrer" target="_blank">
                         <svg  class="media-icon" width="20" height="20">
                             <use href="./images/icons.svg#icon-facebook"></use>
                         </svg>
                     </a>
                 </li>
                 <li class="social-link-item">
-                    <a href="" class="link footer-link">
+                    <a href="https://www.linkedin.com/login" 
+                    class="link footer-link" rel="noopener nofollow noreferrer" target="_blank">
                         <svg  class="media-icon" width="20" height="20">
                             <use href="./images/icons.svg#icon-linkedin"></use>
                         </svg>
