@@ -531,8 +531,8 @@ main {
     background-color: var(--accent-color);
     border:none;
     transition: background-color var(--transition-duration) 
-                var(--transition-timing-function);
-                fill: var(--transition-duration) var(--transition-timing-function);
+                var(--transition-timing-function),
+                fill var(--transition-duration) var(--transition-timing-function);
 }
 
 .checkbox .link {
@@ -1029,7 +1029,7 @@ main {
 
     transition: color var(--transition-duration) var(--transition-timing-function),
                 background-color var(--transition-duration) var(--transition-timing-function),
-                box-shadov var(--transition-duration) var(--transition-timing-function);
+                box-shadow var(--transition-duration) var(--transition-timing-function);
 }
 
 .button-filter:hover,
